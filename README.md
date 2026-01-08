@@ -28,6 +28,7 @@ The goal is to:
 ```python
 datasets.FashionMNIST(..., download=True)
 
+---
 
 ## ▶️ How to Run
 
